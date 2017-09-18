@@ -557,7 +557,7 @@ Example:
 
 The attrs-tag and attrs-tag-from-model is as same as radio button for example see [radio button example](#radio-example)
 
-<h1 id="#disable-tag-format">Disable tag json format string</h1>
+<h1 id="disable-tag-format">Disable tag json format string</h1>
 
 Use disable tag format attribute to disable specific tag you don't want to show in your form
 
