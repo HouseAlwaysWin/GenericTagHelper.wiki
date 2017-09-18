@@ -18,6 +18,7 @@ For .NET CLI: _**dotnet add package GenericTagHelper**_
 
 ## TagHelpers Details
 
-See 
-See Table TagHelper Page
+[Form TagHelper](https://github.com/HouseAlwaysWin/GenericTagHelper/wiki/Form-TagHelper)
+
+[Table TagHelper](https://github.com/HouseAlwaysWin/GenericTagHelper/wiki/Table-TagHelper)
 
