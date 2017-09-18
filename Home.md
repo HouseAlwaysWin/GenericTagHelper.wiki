@@ -8,6 +8,7 @@ GenericTagHelper give you more easy way to handle your razor view,the purpose of
 ## Requirement
 
 Asp.net core 1.0 above
+
 .netstandard 1.6 above
 
 ## Installation
