@@ -19,6 +19,8 @@ for example:
 </form>
 ```
 
+
+
 This will generate form according your view model's properties.
 
 You can still use asp-validation-summary,asp-action,asp-controller,asp-antiforgery...etc
@@ -52,7 +54,7 @@ You can still use asp-validation-summary,asp-action,asp-controller,asp-antiforge
    <td>attrs-tag<strong>
 
 (Use json format string)</strong></td>
-   <td>This tag is used for change your form's attributes,and it attribute will apply all same type of tag from your form,for more detail see under paragraph.</td>
+   <td>This tag is used for change your form's attributes,and it attribute will apply all same type of tag from your form,for more detail see <a href="#json-tag-format">Introduction section</a> </td>
   </tr>
 
   <tr>
@@ -299,3 +301,5 @@ Special properties attritubes
  </tbody>
 
 </table>
+
+<h1 id="json-tag-format">Introduction attrs-tag,content-tag json format</h1>
