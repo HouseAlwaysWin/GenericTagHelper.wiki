@@ -199,3 +199,103 @@ You can still use asp-validation-summary,asp-action,asp-controller,asp-antiforge
 
 </table>
 
+Special properties attritubes
+
+<strong>note: these attribute is changed your tag symbol to these attributes: attrs-tag,content-tag,attrs-tag-from-model,content-tag-from-model,it's not recommended to change it.</strong>
+<table>
+
+ <thead>
+  <tr>
+   <td><strong>Properties</strong></td>
+   <td><strong>Description</strong></td>
+  </tr>
+ </thead>
+
+ <tbody>
+  <tr>
+   <td>tag-form-title</td>
+   <td>Change form tag title symbol,default is <strong>title</strong></td>
+  </tr>
+
+  <tr>
+   <td>tag-validation-sum</td>
+   <td>Change form tag validation-summary symbol,default is <strong>validation_sum</strong></td>
+  </tr>
+
+  <tr>
+   <td>tag-validation-group</td>
+   <td>Change form validation-group symbol,default is <strong>validation_gruop</strong></td>
+  </tr>
+
+  <tr>
+   <td>tag-validation</td>
+   <td>Change form validation symbol,default is <strong>validation</strong></td>
+  </tr>
+
+  <tr>
+   <td>tag-form-group</td>
+   <td>Change form group symbol,default is <strong>group</strong></td>
+  </tr>
+
+  <tr>
+   <td>tag-form-label</td>
+   <td>Change form label symbol,default is <strong>label</strong></td>
+  </tr>
+
+  <tr>
+   <td>tag-form-input</td>
+   <td>Change form input symbol,default is <strong>input</strong></td>
+  </tr>
+
+  <tr>
+   <td>tag-checkbox-fieldset</td>
+   <td>Change checkbox fieldset tag symbol,default is <strong>checkbox_group</strong></td>
+  </tr>
+
+  <tr>
+   <td>tag-checkbox-label</td>
+   <td>Change checkbox fieldset tag symbol,default is <strong>checkbox_group</strong></td>
+  </tr>
+
+  <tr>
+   <td>tag-checkbox-input</td>
+   <td>Change checkbox input tag symbol,default is <strong>checkbox_input</strong></td>
+  </tr>
+
+  <tr>
+   <td>tag-radio-fieldset</td>
+   <td>Change radio button fieldset tag symbol,default is <strong>radio_group</strong></td>
+  </tr>
+
+  <tr>
+   <td>tag-radio-label</td>
+   <td>Change radio button label tag symbol,default is <strong>radio_label/strong></td>
+  </tr>
+
+  <tr>
+   <td>tag-radio-input</td>
+   <td>Change radio input tag symbol,default is <strong>radio_input</strong></td>
+  </tr>
+
+  <tr>
+   <td>tag-select-option</td>
+   <td>Change select's option tag symbol,default is <strong>option</strong></td>
+  </tr>
+
+  <tr>
+   <td>tag-select-input</td>
+   <td>Change select tag symbol,default is <strong>select</strong></td>
+  </tr>
+
+  <tr>
+   <td>tag-cols-list-group</td>
+   <td>Change column's list tag symbol,default is <strong>cols_list_group</strong></td>
+  </tr>
+
+  <tr>
+   <td>tag-label-div</td>
+   <td>Change checkbox and radio's list label tag symbol,default is <strong>label_div</strong></td>
+  </tr>
+ </tbody>
+
+</table>
