@@ -145,3 +145,120 @@ This will generate table according your view model's properties.
  </tbody>
 </table>
 
+
+
+<h1 id="tag-symbol-attrs">Tag Symbol attributes</h1>
+<strong>note: these attribute is changed your tag symbol to these attributes: attrs-tag,content-tag,attrs-tag-from-model,content-tag-from-model,it's not recommended to change it.</strong>
+<table>
+
+ <thead>
+  <tr>
+   <td><strong>Properties</strong></td>
+   <td><strong>Description</strong></td>
+  </tr>
+ </thead>
+
+ <tbody>
+  <tr>
+   <td>tag-table</td>
+   <td>Change table tag symbol,default is <strong>table</strong></td>
+  </tr>
+
+  <tr>
+   <td>tag-table-title</td>
+   <td>Change table-title tag symbol,default is <strong>title</strong></td>
+  </tr>
+
+  <tr>
+   <td>tag-table-head</td>
+   <td>Change thead tag symbol,default is <strong>thead</strong></td>
+  </tr>
+
+  <tr>
+   <td>tag-table-thead-row</td>
+   <td>Change thead's tr tag symbol,default is <strong>thead_row</strong></td>
+  </tr>
+
+  <tr>
+   <td>tag-table-head-index</td>
+   <td>Change index head tag symbol,default is <strong>thead_index</strong></td>
+  </tr>
+
+  <tr>
+   <td>tag-table-body</td>
+   <td>Change tbody tag symbol,default is <strong>tbody</strong></td>
+  </tr>
+
+  <tr>
+   <td>tag-table-body-row</td>
+   <td>Change tbody's tr tag symbol,default is <strong>tbody_row</strong></td>
+  </tr>
+
+  <tr>
+   <td>tag-table-body-td</td>
+   <td>Change tbody's td tag symbol,default is <strong>td</strong></td>
+  </tr>
+
+  <tr>
+   <td>tag-table-body-td-row</td>
+   <td>Change specific number of row's td tag symbol,default is <strong>td_row_your row number)</strong></td>
+  </tr>
+
+  <tr>
+   <td>tag-table-body-td-col</td>
+   <td>Change specific number of col's td tag symbol,default is <strong>td_col_your col number</strong></td>
+  </tr>
+
+  <tr>
+   <td>tag-table-td-index</td>
+   <td>Change index's td tag symbol,default is <strong>td_index_your row number</strong>or<strong>td_index</strong></td>
+  </tr>
+
+ <tr>
+   <td>tag-table-body-td-o</td>
+   <td>Change tbody's td tag symbol,o mean it override content,default is <strong>td_o</strong></td>
+  </tr>
+
+  <tr>
+   <td>tag-table-body-td-row-o</td>
+   <td>Change specific number of row's td tag symbol,o mean it override content,default is <strong>td_row_o_your row number)</strong></td>
+  </tr>
+
+  <tr>
+   <td>tag-table-body-td-col-o</td>
+   <td>Change specific number of col's td tag symbol,o mean it override content,default is <strong>td_col_o_your col number</strong></td>
+  </tr>
+
+  <tr>
+   <td>tag-table-td-index-o</td>
+   <td>Change index's td tag symbol,o mean it override content,default is <strong>td_index_o_your row number</strong>or<strong>td_index</strong></td>
+  </tr>
+
+  <tr>
+   <td>tag-radio-label</td>
+   <td>Change radio button label tag symbol,default is <strong>radio_label</strong></td>
+  </tr>
+
+  <tr>
+   <td>tag-table-panel-head</td>
+   <td>Change panel-head tag symbol,default is <strong>panel_head</strong></td>
+  </tr>
+
+  <tr>
+   <td>tag-table-panel-body</td>
+   <td>Change panel-body tag symbol,default is <strong>panel_body</strong></td>
+  </tr>
+
+  <tr>
+   <td>tag-table-panel-head-o</td>
+   <td>Change panel-head tag symbol,o mean it override content,default is <strong>panel_head_o</strong></td>
+  </tr>
+
+  <tr>
+   <td>tag-table-panel-body-o</td>
+   <td>Change panel-body tag symbol,o mean it override content,default is <strong>panel_body_o</strong></td>
+  </tr>
+ </tbody>
+
+</table>
+
