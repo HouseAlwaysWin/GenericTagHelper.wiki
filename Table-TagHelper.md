@@ -148,7 +148,7 @@ This will generate table according your view model's properties.
 
 
 <h1 id="tag-symbol-attrs">Tag Symbol attributes</h1>
-<strong>note: these attribute is changed your tag symbol to these attributes: attrs-tag,content-tag,attrs-tag-from-model,content-tag-from-model,it's not recommended to change it.</strong>
+<strong>note: these attributes are changed your tag symbol to these attributes: attrs-tag,content-tag,it's not recommended to change it.</strong>
 <table>
 
  <thead>
@@ -262,3 +262,86 @@ This will generate table according your view model's properties.
 
 </table>
 
+<h1 id="item-tag-format">item format string </h1>
+
+Give json format string to attribute's content, like this:
+
+```json
+ items="[{id:'1',Name:'Stark',Gender:'male'},
+         {id:'2',Name:'Sansa',Gender:'female'}]"
+```
+
+or You can serialize your data in your view model.
+
+<h1 id="attrs-tag-format">Attribute format string </h1>
+
+The attrs-tag json format is:
+
+```json
+attrs-tag="{
+ tag symbol:{ attribute:'attribute's content'}
+}"
+```
+
+For example:
+
+Your table is like this:
+
+```html
+<div generic="" class="panel panel-primary">
+ <div class="panel-heading" style="">Customer</div>
+ <table class="table table-primary">
+  <thead style="color:blue">
+   <tr><th>index</th>
+   <th>Id</th>
+   <th>Name</th>
+   <th>Gender</th>
+  </tr>
+  </thead>
+  <tbody>
+   <tr>
+    <td>1</td>
+    <td>Jon Snow</td>
+    <td>male</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>Sansa Stark</td>
+    <td>female</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>Ned Stark</td>
+    <td>male</td>
+  </tr>
+ </tbody>
+</table>
+</div>
+```
+And you want to change first row to red color,second column to blue color,third row and second column data to pink:
+
+```json
+ attrs-tag="{
+          td_row_1:{style:'color:red;'},
+          td_col_2:{style:'color:blue;'},
+          td_3_2:{style:'color:pink;'}
+       }"
+```
+
+The td format is like this 
+
+```json
+td_row_ + your row
+td_col_ + your column
+td_ + your row +_+ your column
+
+```
+
+You can add "*" to show your current primary key value in your row data like this:
+
+```json
+ td_row_1:{id:'id*',style:'color:red;'},
+ td_col_2:{id:'id*',style:'color:blue;'},
+ td_3_2:{class:'class*',style:'color:pink;'}
+```
+This will show your primary key with your attribute tags,like id+primary key or class+primary key.
