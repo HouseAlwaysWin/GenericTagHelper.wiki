@@ -118,7 +118,7 @@ This will generate table according your view model's properties.
   <tr>
    <td>table-primary-key
 
-<strong>(Use json format string)</strong></td>
+<strong>(Use string)</strong></td>
    <td>This attribute is your primary-key property from your model. See more detail in <a href="#attrs-tag-format">attrs-tag format string section</a></td>
   </tr>
 
@@ -271,7 +271,7 @@ Give json format string to attribute's content, like this:
          {id:'2',Name:'Sansa',Gender:'female'}]"
 ```
 
-or You can serialize your data in your view model.
+or You can serialize your data in your controller.
 
 <h1 id="attrs-tag-format">Attribute format string </h1>
 
@@ -283,7 +283,7 @@ attrs-tag="{
 }"
 ```
 
-For example:
+<h2 id="attrs-tag-example">For Example:</h2>
 
 Your table is like this:
 
@@ -344,3 +344,48 @@ You can add "*" to show your current primary key value in your row data like thi
  td_3_2:{class:'class*'}
 ```
 This will show your primary key with your attribute tags,like id+primary key or class+primary key.
+
+<h1 id="content-tag-format">Attribute format string </h1>
+
+The content-tag json format is:
+
+```json
+attrs-tag="{
+ tag symbol: 'html string'
+}"
+```
+
+The main json format rules are as same as attrs-tag <a href="#attrs-tag-example">See Example</a>
+
+<h1 id="sort-tag-format">Table sort data json format string</h1>
+
+Sort data  json string format :
+
+```json
+  table-sort-data="[your data list]"
+```
+
+<h2>For Example:</h2>
+
+Your default data list's sequence is "Id, Name Gender"
+and you want to sort it to Name,Gender,Id:
+
+```html
+table-sort-data="['Name','Gender','Id']"
+```
+
+or you want to only show Name and Gender:
+
+```html
+table-sort-data="['Name','Gender']"
+```
+
+<h1 id="head-tag-format">Table head data list json format string</h1>
+
+This json format is like this:
+
+```json
+     table-head-data="[your data list]"
+```
+
+example is as same as table-sort-data.<a href="#sort-tag-format">See Example</a>
