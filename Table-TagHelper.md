@@ -19,7 +19,53 @@ for example:
 </table>
 ```
 
-This will generate table according your view model's properties.
+This will generate table and panel,panel-head,panel-body div tag in your view:
+
+```html
+<div> -->panel
+ <div></div> --> panel-head
+ <div></div> --> panel-body
+ <table>
+ </table>
+</div>
+```
+And you want to add bootstrap style class to panel div,heading and body content,you can use attrs-tag and content-tag:
+
+```html
+<table generic items="@Model"
+       class="panel panel-primary"
+       attrs-tag="{
+          panel_head:{class:'panel-heading'},
+          panel_body:{class:'panel-body'}
+       }"
+       content-tag:{
+         panel_head:'table panel heading'
+         panel_body:'table panel body'
+       }"
+</table>
+
+```
+
+if you don't want the panel with your table you can use disable properties
+
+```html
+<table generic items="@Model"
+       disable-panel="true"
+       disable-panel-head="true"
+       disable-panel-body="true"
+</table>
+```
+
+This will not generate div to your table,so you can add any attributes to your table directly:
+
+```html
+<table generic items="@Model"
+       disable-panel="true"
+       disable-panel-head="true"
+       disable-panel-body="true"
+       class="table table-primary"
+</table>
+```
 
 ## Table TagHelper properties
 
