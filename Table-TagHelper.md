@@ -79,6 +79,13 @@ This will not generate div to your table,so you can add any attributes to your t
  <tbody>
 
   <tr>
+   <td>no-items-message<strong>
+
+(Use html string)</strong></td>
+   <td>This attribute show message when items is 0 or null</td>
+  </tr>
+
+  <tr>
    <td>items<strong>
 
 (Use json format string)</strong></td>
