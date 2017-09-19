@@ -15,7 +15,7 @@ for example:
 
 ``` html
 <form generic form-model="@Model">
-
+ 
 </form>
 ```
 
@@ -24,6 +24,20 @@ for example:
 This will generate form according your view model's properties.
 
 You can still use asp-validation-summary,asp-action,asp-controller,asp-antiforgery...etc
+
+<hr/>
+
+You can add Submit button or Cancel button in your form
+
+``` html
+<form generic form-model="@Model">
+ <input class="btn btn-primary" type="submit" value="Sumit" />
+ <a class="btn btn-danger" asp-action="Index" asp-controller="Home">
+        Cancel
+ </a>
+</form>
+```
+This will append Submit button and Cancel button content after your model's loading.
 
 ## Form TagHelper properties
 
