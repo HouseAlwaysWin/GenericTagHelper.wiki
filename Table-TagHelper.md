@@ -334,14 +334,13 @@ The td format is like this
 td_row_ + your row
 td_col_ + your column
 td_ + your row +_+ your column
-
 ```
 
 You can add "*" to show your current primary key value in your row data like this:
 
 ```json
- td_row_1:{id:'id*',style:'color:red;'},
- td_col_2:{id:'id*',style:'color:blue;'},
- td_3_2:{class:'class*',style:'color:pink;'}
+ td_row_1:{id:'id*'},
+ td_col_2:{id:'id*'},
+ td_3_2:{class:'class*'}
 ```
 This will show your primary key with your attribute tags,like id+primary key or class+primary key.
