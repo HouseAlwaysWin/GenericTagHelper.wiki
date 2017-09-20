@@ -3,7 +3,7 @@
 
 ## Intruduction
 
-GenericTagHelper give you more easy way to handle your razor view,the purpose of using this taghelper is for repeating tags.for instance, you have many forms or tables and you always repeating your label,input,validation tags.
+GenericTagHelper give you more easy way to handle your razor view,the purpose of using this taghelper is for no repeating html code.for instance, you have many forms or tables and you always repeating your label,input,validation html code.
 
 ## Requirement
 
