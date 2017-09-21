@@ -38,7 +38,7 @@ You can add Submit button or Cancel button in your form
 ```
 This will append Submit button and Cancel button content after your model's loading.
 
-You can add default asp-*  taghelper attribute in your form:
+You can add default asp-*  taghelpers attribute in your form:
 
 ```
 <form generic form-model="@Model"
