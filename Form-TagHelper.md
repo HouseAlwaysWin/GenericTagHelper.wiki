@@ -23,7 +23,6 @@ for example:
 
 This will generate form according your view model's properties.
 
-You can still use asp-validation-summary,asp-action,asp-controller,asp-antiforgery...etc
 
 <hr/>
 
