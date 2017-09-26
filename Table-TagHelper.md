@@ -14,7 +14,7 @@ use generic attribute in your table and give items data with your view model
 for example:
 
 ``` html
-<table generic items="@Model">
+<table generic items="@Model.JsonItems">
 
 </table>
 ```
